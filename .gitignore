@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables
+.env
+.env.local
+
+# Personal presentation guide
+PRESENTATION_GUIDE.md
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Generated artifacts
+artifacts/calls/*.json
+artifacts/recordings/*
+artifacts/analysis/*
+!artifacts/calls/.gitkeep
+!artifacts/recordings/.gitkeep
+!artifacts/analysis/.gitkeep
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Distribution
+dist/
+build/
+*.egg-info/
